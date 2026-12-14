@@ -3,7 +3,7 @@
 
 ### 制約ソルバー・最適化
 - [ひとりにしてくれ整形ツール](https://mainasuyon.github.io/hitori_anaume/)：SATソルバー内蔵のブラウザ版
-- [CP-SATによるパズルソルバー集](https://github.com/mainasuyon/ortools_training)：スリザーリンク最小ヒント探索（CEGAR）、シロクロリンク色割り振り最適化、スラロームほか
+- [CP-SATによるスリザーリンク表出最小化](https://github.com/mainasuyon/ortools-slitherlink-minimize)：スリザーリンク最小ヒント探索（貪欲法、CEGAR）
 - ブログ：[Sugar→CP-SAT移行体験記](https://mainasuyon.hatenadiary.org/entry/2026/12/06/160314)
 
 ### パズル作家として
